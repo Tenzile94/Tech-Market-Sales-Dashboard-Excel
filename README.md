@@ -5,7 +5,7 @@ Sales performance analysis using Excel, Power Query, PivotTables, interactive da
 
 ![Tech Market Sales Dashboard](images/tech-market-dashboard.png)
 
-## 🇬🇧 English
+## EN
 
 ### Project Overview
 This project focuses on analyzing three months of sales data for Tech Market, a technology retail business. The main goal was to consolidate and clean raw data, analyze sales performance, and develop an interactive dashboard to support data-driven decision-making.
@@ -16,6 +16,12 @@ This project focuses on analyzing three months of sales data for Tech Market, a 
 - PivotTables
 - Excel Dashboard
 - What-If Analysis (Goal Seek, Scenario Manager)
+- Calculations
+  - sumifs
+  - countifs
+  - xlookup
+  - vlookup
+  - index-match 
 
 ### Project Workflow
 
@@ -48,7 +54,7 @@ This project focuses on analyzing three months of sales data for Tech Market, a 
 
 ---
 
-## 🇦🇿 Azərbaycan dili
+## 🇦🇿 
 
 ### Layihə haqqında
 Bu layihə Tech Market texnologiya mağazasının 3 aylıq satış məlumatlarının təhlilini əhatə edir. Əsas məqsəd xam məlumatları birləşdirmək, təmizləmək, satış performansını analiz etmək və biznes qərarlarının qəbulunu dəstəkləyən interaktiv dashboard hazırlamaqdır.
@@ -59,6 +65,12 @@ Bu layihə Tech Market texnologiya mağazasının 3 aylıq satış məlumatları
 - Pivot Tables
 - Excel Dashboard
 - What-If Analysis (Goal Seek, Scenario Manager)
+- Calculations
+  - sumifs
+  - countifs
+  - xlookup
+  - vlookup
+  - index-match 
 
 ### Layihənin mərhələləri
 
