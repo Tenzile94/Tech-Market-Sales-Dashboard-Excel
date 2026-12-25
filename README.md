@@ -16,6 +16,8 @@ This project focuses on analyzing three months of sales data for Tech Market, a 
 - PivotTables
 - Excel Dashboard
 - What-If Analysis (Goal Seek, Scenario Manager)
+- Conditional Formatting
+- Data validation
 - Calculations
   - sumifs
   - countifs
@@ -65,6 +67,8 @@ Bu layihə Tech Market texnologiya mağazasının 3 aylıq satış məlumatları
 - Pivot Tables
 - Excel Dashboard
 - What-If Analysis (Goal Seek, Scenario Manager)
+- Conditional Formatting
+- Data validation
 - Calculations
   - sumifs
   - countifs
